@@ -30,4 +30,5 @@ backend, database, qualche app mobile.
 **con cosa lavoro**: TypeScript, Next.js, Astro, Node, SQL (MariaDB, MySQL, Postgres),
 Supabase, Claude Code
 
-fuori dal terminale: cinema soprattutto, poi spazio, videogiochi e musica. elden lord.
+fuori dal terminale: cinema soprattutto, poi, videogiochi e musica
+mi piace anche guardare verso il cielo cosa c'è
