@@ -9,6 +9,16 @@ backend, database, qualche app mobile.
   e strumenti da tavolo per il mio gruppo. i giocatori dal telefono, il DM dal laptop,
   tutto in realtime.
 
+**progetti con lo studio** (lavoro di squadra, il codice è dei clienti e qui non lo trovi)
+- **Acquario di Genova**: Blue Sentinel, l'app-gioco dell'acquario con missioni in AR/3D e quiz.
+  Next.js, Three.js, WebXR, Capacitor.
+- **Expery**: totem touch per strutture ricettive, un concierge digitale e una vetrina
+  pubblicitaria fatti per restare accesi per giorni senza piantarsi. Next.js, Capacitor, cache offline.
+- **Fonte del Cesare**: app per gli ospiti e gestionale di camere e soggiorni.
+  Next.js, Capacitor, MUI.
+- **CET Grecia**: gestionale per attività, assegnazioni, magazzino e disponibilità dei team,
+  in inglese e greco. Angular.
+
 **con cosa lavoro**: TypeScript, Next.js, Astro, Node, SQL (MariaDB, MySQL, Postgres),
 Supabase, Claude Code
 
