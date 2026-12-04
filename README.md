@@ -8,6 +8,8 @@ backend, database, qualche app mobile.
 - [dnd-companion](https://github.com/belisariusFox/dnd-companion): schede personaggio D&D 2024
   e strumenti da tavolo per il mio gruppo. i giocatori dal telefono, il DM dal laptop,
   tutto in realtime.
+- [FarMagia](https://far-magia.it): il sito e il negozio online di una bottega di giocattoli
+  di Monselice, con i regali da cercare per età. Next.js 16 headless su Shopify, su Cloud Run.
 
 **progetti con lo studio** (lavoro di squadra, il codice è dei clienti e qui non lo trovi)
 - **Acquario di Genova**: Blue Sentinel, l'app-gioco dell'acquario con missioni in AR/3D e quiz.
