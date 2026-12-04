@@ -24,8 +24,9 @@ backend, database, qualche app mobile.
   pubblicitaria fatti per restare accesi per giorni senza piantarsi. Next.js, Capacitor, cache offline.
 - **Fonte del Cesare**: app per gli ospiti e gestionale di camere e soggiorni.
   Next.js, Capacitor, MUI.
-- **CET Grecia**: gestionale per attività, assegnazioni, magazzino e disponibilità dei team,
-  in inglese e greco. Angular.
+- **CET Grecia**: strumento interno di un gruppo internazionale del beverage per il mercato greco,
+  un gestionale per attività, assegnazioni, magazzino e disponibilità dei team, in inglese e greco. Angular.
+- **GDO**: app per i clienti e gamification per insegne della grande distribuzione italiana.
 
 **con cosa lavoro**: TypeScript, Next.js, Astro, Node, SQL (MariaDB, MySQL, Postgres),
 Supabase, Claude Code
